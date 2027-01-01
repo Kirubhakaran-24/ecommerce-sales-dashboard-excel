@@ -1,0 +1,10 @@
+# Office temp files and OS noise
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+# Power BI / Excel autosave
+*.pbix.bak
+*.xlsx.bak
+# Keep large raw data out of Git (link to the source instead)
+data/raw/
