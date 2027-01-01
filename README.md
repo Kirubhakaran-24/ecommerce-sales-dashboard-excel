@@ -11,7 +11,7 @@ An interactive Excel dashboard built on 250,000 e-commerce orders (Jun 2024 to J
 
 ## Dataset
 Three tables: customers (40,000), products (2,000) and sales (250,000 orders). See [docs/data_dictionary.md](docs/data_dictionary.md).
-**TODO: add the dataset source link here.**
+Source: [Indian E-Commerce Sales Analytics Dataset (Kaggle)](https://www.kaggle.com/datasets/jatinkhandelwal112/indian-e-commerce-sales-analytics-dataset)
 
 ## Approach
 1. **Power Query:** merged the customers, products and sales tables, cleaned the data and removed personal columns.
@@ -54,4 +54,3 @@ Power Query, data modelling, DAX, KPI design, PivotTables and PivotCharts, dashb
 ## Author
 Kirubhakaran G, [LinkedIn](https://www.linkedin.com/in/kirubha-karan-4709711b2), gkirubhakaran24@gmail.com
 
-**TODO: https://www.kaggle.com/datasets/jatinkhandelwal112/indian-e-commerce-sales-analytics-dataset
