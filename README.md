@@ -46,7 +46,7 @@ images/      screenshots used in this README
 ```
 
 ## How to use
-Open `dashboard/Ecom_Dashboard.xlsx` in Excel 2016 or later, enable the Data Model if prompted, and use the slicers at the top of the Dashboard sheet.
+Open `dashboard/Ecom_Dashboard.xlsx` in Excel 2019 or Microsoft 365, enable the Data Model if prompted, and use the slicers at the top of the Dashboard sheet.
 
 ## Skills demonstrated
 Power Query, data modelling, DAX, KPI design, PivotTables and PivotCharts, dashboard layout.
